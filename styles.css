@@ -1,0 +1,81 @@
+
+body{
+    background-color: #ff2dd11e;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.entete{
+    background-color: #FF2DD1;
+    color: aliceblue;
+    text-align: center;
+    height: 60px;
+    width:110%;
+    font-size: small;
+    font-weight: bold;
+    position: fixed;
+    z-index: 1000;
+    margin-top: -50px;
+}
+.hero{
+    text-align: center;
+    font-size: xx-large;
+    color: #FF2DD1;
+    position: relative;
+    top: 100px;
+    margin: 60px;
+}
+
+.title{
+    color: black;
+}
+.AB{
+    color: white;
+    background-color: #FF2DD1;
+    border-radius: 0px 20px 20px 0px;
+}
+.info{
+    color: #ff2dd19b;
+}
+.button{
+    color: aliceblue;
+    height: 60px;
+    width: 200px;
+    font-weight: bold;
+}
+.cartes{
+    position: relative;
+}
+
+.cart1{
+    background-color:black;
+    color: aliceblue;
+    height: 380px;
+    width: 700px;
+    text-align: center;
+    border: 1px solid #FF2DD1;
+    border-radius: 30px;
+    position: relative;
+    left: 100px;
+    top: 100px;
+    margin: 20px;
+
+
+}
+
+button{
+    background-color: #FF2DD1;
+    height: 40px;
+    width:250px;
+    border-radius: 10px;
+    font-size: 20px;
+    border: none;
+}
+
+footer{
+    background-color: #FF2DD1;
+    text-align: center;
+    height: 50px;
+    font-size: large;
+    position: relative;
+    top: 100px;
+
+}
